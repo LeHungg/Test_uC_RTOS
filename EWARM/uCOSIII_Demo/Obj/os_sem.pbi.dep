@@ -1,0 +1,20 @@
+os_sem.pbi: \
+  D:\MY\ RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\Micrium\uC_OS3\Source\os_sem.c \
+  D:\MY\ RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\Micrium\uC_OS3\Source/os.h \
+  D:\MY\ RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\..\Micrium\Cfg\os_cfg.h \
+  D:\MY\ RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\..\Micrium\Cfg\os_cfg_app.h \
+  D:\MY\ RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\..\Micrium\uC_CPU\uC-CPU-develop\cpu_core.h \
+  D:\MY\ RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\..\Micrium\uC_CPU\uC-CPU-develop\ARM-Cortex-M\ARMv7-M\IAR\cpu.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\intrinsics.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\iccarm_builtin.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\yvals.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\DLib_Defaults.h \
+  C:\\Program\ Files\ (x86)\\IAR\ Systems\\Embedded\ Workbench\ 8.3\\arm\\inc\\c\\DLib_Config_Full.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\DLib_Product.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\iar_intrinsics_common.h \
+  D:\MY\ RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\..\Micrium\uC_CPU\uC-CPU-develop\cpu_def.h \
+  D:\MY\ RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\..\Micrium\Cfg\cpu_cfg.h \
+  D:\MY\ RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\..\Micrium\uC_LIB\lib_def.h \
+  D:\MY\ RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\Micrium\uC_OS3\Source/os_type.h \
+  D:\MY\ RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\..\Micrium\uC_OS3\Ports\ARM-Cortex-M\ARMv7-M\IAR\os_cpu.h \
+  D:\MY\ RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\Micrium\uC_OS3\Source/os_trace.h

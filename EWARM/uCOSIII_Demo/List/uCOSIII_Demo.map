@@ -1,0 +1,569 @@
+###############################################################################
+#
+# IAR ELF Linker V8.40.2.214/W32 for ARM                  27/Dec/2026  02:05:52
+# Copyright 2007-2019 IAR Systems AB.
+#
+#    Output file  =
+#        D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Exe\uCOSIII_Demo.out
+#    Map file     =
+#        D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\List\uCOSIII_Demo.map
+#    Command line =
+#        -f C:\Users\Dell\AppData\Local\Temp\EW90C0.tmp ("D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\cpu_a.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\cpu_c.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\cpu_core.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\gpio.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\lib_ascii.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\lib_math.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\lib_mem.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\lib_str.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\main.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_cfg_app.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_core.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_cpu_a.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_cpu_c.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_dbg.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_flag.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_mem.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_msg.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_mutex.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_prio.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_q.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_sem.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_stat.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_task.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_tick.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_time.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_tmr.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\os_var.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\startup_stm32l433xx.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_cortex.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_dma.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_dma_ex.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_exti.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_flash.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_flash_ex.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_flash_ramfunc.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_gpio.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_i2c.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_i2c_ex.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_msp.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_pwr.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_pwr_ex.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_rcc.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_rcc_ex.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_tim.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_tim_ex.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_hal_timebase_tim.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\stm32l4xx_it.o"
+#        "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj\system_stm32l4xx.o"
+#        --no_out_extension -o "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Exe\uCOSIII_Demo.out"
+#        --redirect _Printf=_PrintfFullNoMb --redirect _Scanf=_ScanfFullNoMb
+#        --map "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\List\uCOSIII_Demo.map"
+#        --config "D:\MY
+#        RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM/stm32l433xx_flash.icf"
+#        --semihosting --entry __iar_program_start --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x800'0000 { ro section .intvec };
+"P1":  place in [from 0x800'0000 to 0x803'ffff] { ro };
+define block CSTACK with size = 1K, alignment = 8 { };
+define block HEAP with size = 512, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'ffff] {
+          rw, block CSTACK, block HEAP };
+initialize by copy { rw };
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"A0":                                       0x18c
+  .intvec            ro code   0x800'0000   0x18c  startup_stm32l433xx.o [1]
+                             - 0x800'018c   0x18c
+
+"P1":                                      0x1748
+  .text              ro code   0x800'018c   0x758  stm32l4xx_hal_rcc.o [1]
+  .text              ro code   0x800'08e4    0x9c  stm32l4xx_hal_timebase_tim.o [1]
+  .text              ro code   0x800'0980     0xc  stm32l4xx_hal.o [1]
+  .text              ro code   0x800'098c    0x84  stm32l4xx_hal_pwr_ex.o [1]
+  .text              ro code   0x800'0a10   0x26a  stm32l4xx_hal_tim.o [1]
+  .text              ro code   0x800'0c7a    0x3a  zero_init3.o [4]
+  .text              ro code   0x800'0cb4    0x9c  stm32l4xx_hal_cortex.o [1]
+  .text              ro code   0x800'0d50     0x2  stm32l4xx_hal_tim.o [1]
+  .text              ro code   0x800'0d52     0x2  stm32l4xx_hal_tim.o [1]
+  .text              ro code   0x800'0d54    0xbc  main.o [1]
+  .text              ro code   0x800'0e10     0x2  stm32l4xx_hal_tim_ex.o [1]
+  .text              ro code   0x800'0e12     0x2  stm32l4xx_hal_tim_ex.o [1]
+  .text              ro code   0x800'0e14     0x2  stm32l4xx_hal_tim.o [1]
+  .text              ro code   0x800'0e16     0x2  stm32l4xx_hal_tim_ex.o [1]
+  .text              ro code   0x800'0e18     0x2  stm32l4xx_hal_tim.o [1]
+  .text              ro code   0x800'0e1a    0x2e  copy_init3.o [4]
+  .text              ro code   0x800'0e48    0x1e  stm32l4xx_hal.o [1]
+  .text              ro code   0x800'0e68    0x30  gpio.o [1]
+  .text              ro code   0x800'0e98    0x14  memset.o [4]
+  .text              ro code   0x800'0eac    0x10  stm32l4xx_hal_pwr.o [1]
+  .text              ro code   0x800'0ebc    0x10  stm32l4xx_hal_rcc_ex.o [1]
+  .text              ro code   0x800'0ecc    0x10  stm32l4xx_hal.o [1]
+  .text              ro code   0x800'0edc    0x30  stm32l4xx_hal_msp.o [1]
+  .text              ro code   0x800'0f0c    0x12  ABImemset_small.o [4]
+  .text              ro code   0x800'0f20   0x2ec  os_core.o [1]
+  .text              ro code   0x800'120c    0x78  os_prio.o [1]
+  CODE               ro code   0x800'1284   0x120  os_cpu_a.o [1]
+  CODE               ro code   0x800'13a4    0x54  cpu_a.o [1]
+  .text              ro code   0x800'13f8    0x68  os_cpu_c.o [1]
+  .text              ro code   0x800'1460    0x38  os_time.o [1]
+  .text              ro code   0x800'1498   0x110  os_tick.o [1]
+  .text              ro code   0x800'15a8    0x22  os_mutex.o [1]
+  .text              ro code   0x800'15cc    0xb0  os_task.o [1]
+  .rodata            const     0x800'167c    0x30  system_stm32l4xx.o [1]
+  .text              ro code   0x800'16ac    0x28  data_init.o [4]
+  .text              ro code   0x800'16d4    0x22  fpinit_M.o [3]
+  .iar.init_table    const     0x800'16f8    0x24  - Linker created -
+  .text              ro code   0x800'171c    0x20  system_stm32l4xx.o [1]
+  .text              ro code   0x800'173c    0x1e  cmain.o [4]
+  .text              ro code   0x800'175a     0x4  low_level_init.o [2]
+  .text              ro code   0x800'175e     0x4  exit.o [2]
+  .text              ro code   0x800'1764     0xa  cexit.o [4]
+  .text              ro code   0x800'1770    0x14  exit.o [5]
+  .text              ro code   0x800'1784    0x18  stm32l4xx_it.o [1]
+  .text              ro code   0x800'179c    0x10  startup_stm32l433xx.o [1]
+  Initializer bytes  const     0x800'17ac    0x10  <for P2-1>
+  .text              ro code   0x800'17bc     0xc  cstartup_M.o [4]
+  .rodata            const     0x800'17c8     0x8  system_stm32l4xx.o [1]
+  .text              ro code   0x800'17d0     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'17d4     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'17d8     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'17dc     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'17e0     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'17e4     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'17e8     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'17ec     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'17f0     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'17f4     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'17f8     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'17fc     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1800     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1804     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1808     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'180c     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1810     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1814     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1818     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'181c     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1820     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1824     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1828     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'182c     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1830     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1834     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1838     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'183c     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1840     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1844     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1848     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'184c     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1850     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1854     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1858     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'185c     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1860     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1864     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1868     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'186c     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1870     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1874     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1878     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'187c     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1880     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1884     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1888     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'188c     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1890     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1894     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'1898     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'189c     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'18a0     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'18a4     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'18a8     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'18ac     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'18b0     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'18b4     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'18b8     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'18bc     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'18c0     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'18c4     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'18c8     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'18cc     0x4  startup_stm32l433xx.o [1]
+  .text              ro code   0x800'18d0     0x4  startup_stm32l433xx.o [1]
+  .rodata            const     0x800'18d4     0x0  zero_init3.o [4]
+  .rodata            const     0x800'18d4     0x0  copy_init3.o [4]
+                             - 0x800'18d4  0x1748
+
+"P2", part 1 of 3:                           0x10
+  P2-1                        0x2000'0000    0x10  <Init block>
+    .data            inited   0x2000'0000     0xc  stm32l4xx_hal.o [1]
+    .data            inited   0x2000'000c     0x4  system_stm32l4xx.o [1]
+                            - 0x2000'0010    0x10
+
+"P2", part 2 of 3:                          0x44c
+  .bss               zero     0x2000'0010   0x300  os_var.o [1]
+  .bss               zero     0x2000'0310    0xc4  os_var.o [1]
+  .bss               zero     0x2000'03d4    0x4c  stm32l4xx_hal_timebase_tim.o [1]
+  .bss               zero     0x2000'0420     0x8  os_cpu_c.o [1]
+  .bss               zero     0x2000'0428     0x8  os_var.o [1]
+  .bss               zero     0x2000'0430     0x8  os_var.o [1]
+  .bss               zero     0x2000'0438     0x4  os_var.o [1]
+  .bss               zero     0x2000'043c     0x4  os_var.o [1]
+  .bss               zero     0x2000'0440     0x4  os_var.o [1]
+  .bss               zero     0x2000'0444     0x4  os_var.o [1]
+  .bss               zero     0x2000'0448     0x4  os_var.o [1]
+  .bss               zero     0x2000'044c     0x4  os_var.o [1]
+  .bss               zero     0x2000'0450     0x4  os_var.o [1]
+  .bss               zero     0x2000'0454     0x1  os_var.o [1]
+  .bss               zero     0x2000'0455     0x1  os_var.o [1]
+  .bss               zero     0x2000'0456     0x1  os_var.o [1]
+  .bss               zero     0x2000'0457     0x1  os_var.o [1]
+  .bss               zero     0x2000'0458     0x1  os_var.o [1]
+  .bss               zero     0x2000'0459     0x1  os_var.o [1]
+                            - 0x2000'045a   0x44a
+
+"P2", part 3 of 3:                          0x400
+  CSTACK                      0x2000'0460   0x400  <Block>
+    CSTACK           uninit   0x2000'0460   0x400  <Block tail>
+                            - 0x2000'0860   0x400
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+   0x800'18d4   0x803'ffff  0x3'e72c
+  0x2000'045c  0x2000'045f       0x4
+  0x2000'0860  0x2000'ffff    0xf7a0
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x44a:
+          0x2000'0010  0x44a
+
+Copy (__iar_copy_init3)
+    1 source range, total size 0x10:
+           0x800'17ac   0x10
+    1 destination range, total size 0x10:
+          0x2000'0000   0x10
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                        ro code  ro data  rw data
+    ------                        -------  -------  -------
+command line/config:
+    -------------------------------------------------------
+    Total:
+
+D:\MY RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj: [1]
+    cpu_a.o                            84
+    gpio.o                             48
+    main.o                            188
+    os_core.o                         748
+    os_cpu_a.o                        288
+    os_cpu_c.o                        104                 8
+    os_mutex.o                         34
+    os_prio.o                         120
+    os_task.o                         176
+    os_tick.o                         272
+    os_time.o                          56
+    os_var.o                                          1'014
+    startup_stm32l433xx.o             672
+    stm32l4xx_hal.o                    58       12       12
+    stm32l4xx_hal_cortex.o            156
+    stm32l4xx_hal_msp.o                48
+    stm32l4xx_hal_pwr.o                16
+    stm32l4xx_hal_pwr_ex.o            132
+    stm32l4xx_hal_rcc.o             1'880
+    stm32l4xx_hal_rcc_ex.o             16
+    stm32l4xx_hal_tim.o               626
+    stm32l4xx_hal_tim_ex.o              6
+    stm32l4xx_hal_timebase_tim.o      156                76
+    stm32l4xx_it.o                     24
+    system_stm32l4xx.o                 32       60        4
+    -------------------------------------------------------
+    Total:                          5'940       72    1'114
+
+dl7M_tln.a: [2]
+    exit.o                              4
+    low_level_init.o                    4
+    -------------------------------------------------------
+    Total:                              8
+
+m7M_tls.a: [3]
+    fpinit_M.o                         34
+    -------------------------------------------------------
+    Total:                             34
+
+rt7M_tl.a: [4]
+    ABImemset_small.o                  18
+    cexit.o                            10
+    cmain.o                            30
+    copy_init3.o                       46
+    cstartup_M.o                       12
+    data_init.o                        40
+    memset.o                           20
+    zero_init3.o                       58
+    -------------------------------------------------------
+    Total:                            234
+
+shb_l.a: [5]
+    exit.o                             20
+    -------------------------------------------------------
+    Total:                             20
+
+    Gaps                               10        2
+    Linker created                              36    1'024
+-----------------------------------------------------------
+    Grand Total:                    6'246      110    2'138
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base    0x800'16f8          --   Gb  - Linker created -
+.iar.init_table$$Limit   0x800'171c          --   Gb  - Linker created -
+?main                    0x800'173d         Code  Gb  cmain.o [4]
+AHBPrescTable            0x800'172c   0x10  Data  Gb  system_stm32l4xx.o [1]
+APBPrescTable            0x800'17c8    0x8  Data  Gb  system_stm32l4xx.o [1]
+BusFault_Handler         0x800'178b    0x2  Code  Gb  stm32l4xx_it.o [1]
+CPU_CntLeadZeros         0x800'13e3         Code  Gb  cpu_a.o [1]
+CPU_CntTrailZeros        0x800'13e9         Code  Gb  cpu_a.o [1]
+CPU_IntDis               0x800'13a5         Code  Gb  cpu_a.o [1]
+CPU_IntEn                0x800'13a9         Code  Gb  cpu_a.o [1]
+CPU_RevBits              0x800'13f3         Code  Gb  cpu_a.o [1]
+CPU_SR_Restore           0x800'13c9         Code  Gb  cpu_a.o [1]
+CPU_SR_Save              0x800'13ad         Code  Gb  cpu_a.o [1]
+CPU_WaitForExcept        0x800'13df         Code  Gb  cpu_a.o [1]
+CPU_WaitForInt           0x800'13db         Code  Gb  cpu_a.o [1]
+CSTACK$$Base            0x2000'0460          --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'0860          --   Gb  - Linker created -
+DebugMon_Handler         0x800'1791    0x2  Code  Gb  stm32l4xx_it.o [1]
+Error_Handler            0x800'0e0d    0x4  Code  Gb  main.o [1]
+HAL_GetTick              0x800'0981    0xc  Code  Wk  stm32l4xx_hal.o [1]
+HAL_IncTick              0x800'0ecd   0x10  Code  Wk  stm32l4xx_hal.o [1]
+HAL_Init                 0x800'0e49   0x1e  Code  Gb  stm32l4xx_hal.o [1]
+HAL_InitTick             0x800'08e5   0x86  Code  Gb  stm32l4xx_hal_timebase_tim.o [1]
+HAL_MspInit              0x800'0edd   0x30  Code  Gb  stm32l4xx_hal_msp.o [1]
+HAL_NVIC_EnableIRQ       0x800'0d25   0x16  Code  Gb  stm32l4xx_hal_cortex.o [1]
+HAL_NVIC_SetPriority     0x800'0ce9   0x3a  Code  Gb  stm32l4xx_hal_cortex.o [1]
+HAL_NVIC_SetPriorityGrouping
+                         0x800'0ccf   0x1a  Code  Gb  stm32l4xx_hal_cortex.o [1]
+HAL_PWREx_ControlVoltageScaling
+                         0x800'0999   0x5c  Code  Gb  stm32l4xx_hal_pwr_ex.o [1]
+HAL_PWREx_GetVoltageRange
+                         0x800'098d    0xc  Code  Gb  stm32l4xx_hal_pwr_ex.o [1]
+HAL_PWR_EnableBkUpAccess
+                         0x800'0ead    0xc  Code  Gb  stm32l4xx_hal_pwr.o [1]
+HAL_RCCEx_EnableMSIPLLMode
+                         0x800'0ebd    0xc  Code  Gb  stm32l4xx_hal_rcc_ex.o [1]
+HAL_RCC_ClockConfig      0x800'061b   0xfa  Code  Gb  stm32l4xx_hal_rcc.o [1]
+HAL_RCC_GetClockConfig   0x800'07f7   0x36  Code  Gb  stm32l4xx_hal_rcc.o [1]
+HAL_RCC_GetPCLK1Freq     0x800'07dd   0x10  Code  Gb  stm32l4xx_hal_rcc.o [1]
+HAL_RCC_GetSysClockFreq
+                         0x800'074b   0x92  Code  Gb  stm32l4xx_hal_rcc.o [1]
+HAL_RCC_OscConfig        0x800'018d  0x456  Code  Gb  stm32l4xx_hal_rcc.o [1]
+HAL_TIMEx_Break2Callback
+                         0x800'0e13    0x2  Code  Wk  stm32l4xx_hal_tim_ex.o [1]
+HAL_TIMEx_BreakCallback
+                         0x800'0e11    0x2  Code  Wk  stm32l4xx_hal_tim_ex.o [1]
+HAL_TIMEx_CommutCallback
+                         0x800'0e17    0x2  Code  Wk  stm32l4xx_hal_tim_ex.o [1]
+HAL_TIM_Base_Init        0x800'0a11   0x1a  Code  Gb  stm32l4xx_hal_tim.o [1]
+HAL_TIM_Base_Start_IT    0x800'0a2b   0x5a  Code  Gb  stm32l4xx_hal_tim.o [1]
+HAL_TIM_IRQHandler       0x800'0ac5  0x140  Code  Gb  stm32l4xx_hal_tim.o [1]
+HAL_TIM_PeriodElapsedCallback
+                         0x800'0df5    0xe  Code  Gb  main.o [1]
+HardFault_Handler        0x800'1787    0x2  Code  Gb  stm32l4xx_it.o [1]
+MSIRangeTable            0x800'167c   0x30  Data  Gb  system_stm32l4xx.o [1]
+MX_GPIO_Init             0x800'0e69   0x30  Code  Gb  gpio.o [1]
+MemManage_Handler        0x800'1789    0x2  Code  Gb  stm32l4xx_it.o [1]
+NMI_Handler              0x800'1785    0x2  Code  Gb  stm32l4xx_it.o [1]
+OSCtxSw                  0x800'1303         Code  Gb  os_cpu_a.o [1]
+OSIdleTaskTCB           0x2000'0310   0xc4  Data  Gb  os_var.o [1]
+OSIntCtxSw               0x800'1303         Code  Gb  os_cpu_a.o [1]
+OSIntEnter               0x800'0f21   0x1a  Code  Gb  os_core.o [1]
+OSIntExit                0x800'0f3b   0x40  Code  Gb  os_core.o [1]
+OSIntNestingCtr         0x2000'0454    0x1  Data  Gb  os_var.o [1]
+OSPrioCur               0x2000'0456    0x1  Data  Gb  os_var.o [1]
+OSPrioHighRdy           0x2000'0457    0x1  Data  Gb  os_var.o [1]
+OSPrioTbl               0x2000'0428    0x8  Data  Gb  os_var.o [1]
+OSRdyList               0x2000'0010  0x300  Data  Gb  os_var.o [1]
+OSRunning               0x2000'0455    0x1  Data  Gb  os_var.o [1]
+OSSchedLockNestingCtr   0x2000'0458    0x1  Data  Gb  os_var.o [1]
+OSSchedRoundRobinDfltTimeQuanta
+                        0x2000'0440    0x4  Data  Gb  os_var.o [1]
+OSSchedRoundRobinEn     0x2000'0459    0x1  Data  Gb  os_var.o [1]
+OSStartHighRdy           0x800'1285         Code  Gb  os_cpu_a.o [1]
+OSTCBCurPtr             0x2000'044c    0x4  Data  Gb  os_var.o [1]
+OSTCBHighRdyPtr         0x2000'0450    0x4  Data  Gb  os_var.o [1]
+OSTaskCtxSwCtr          0x2000'0444    0x4  Data  Gb  os_var.o [1]
+OSTaskSwHook             0x800'13f9   0x2c  Code  Gb  os_cpu_c.o [1]
+OSTickCtr               0x2000'0448    0x4  Data  Gb  os_var.o [1]
+OSTickList              0x2000'0430    0x8  Data  Gb  os_var.o [1]
+OSTimeTick               0x800'1461   0x2a  Code  Gb  os_time.o [1]
+OSTimeTickHook           0x800'1425    0xc  Code  Gb  os_cpu_c.o [1]
+OS_AppTaskSwHookPtr     0x2000'0438    0x4  Data  Gb  os_var.o [1]
+OS_AppTimeTickHookPtr   0x2000'043c    0x4  Data  Gb  os_var.o [1]
+OS_CPU_ExceptStkBase    0x2000'0420    0x4  Data  Gb  os_cpu_c.o [1]
+OS_CPU_PendSVHandler     0x800'130b         Code  Gb  os_cpu_a.o [1]
+OS_CPU_SysTickHandler    0x800'1431   0x20  Code  Gb  os_cpu_c.o [1]
+OS_KA_BASEPRI_Boundary  0x2000'0424    0x4  Data  Gb  os_cpu_c.o [1]
+OS_MutexGrpPrioFindHighest
+                         0x800'15a9   0x22  Code  Gb  os_mutex.o [1]
+OS_PendListChangePrio    0x800'0fcb   0x22  Code  Gb  os_core.o [1]
+OS_PendListInsertPrio    0x800'0fed   0x54  Code  Gb  os_core.o [1]
+OS_PendListRemove        0x800'1041   0x3c  Code  Gb  os_core.o [1]
+OS_PrioGetHighest        0x800'120d   0x1a  Code  Gb  os_prio.o [1]
+OS_PrioInsert            0x800'1227   0x1e  Code  Gb  os_prio.o [1]
+OS_PrioRemove            0x800'1245   0x22  Code  Gb  os_prio.o [1]
+OS_RdyListInsert         0x800'107d   0x24  Code  Gb  os_core.o [1]
+OS_RdyListInsertHead     0x800'10a1   0x34  Code  Gb  os_core.o [1]
+OS_RdyListInsertTail     0x800'10d5   0x32  Code  Gb  os_core.o [1]
+OS_RdyListMoveHeadToTail
+                         0x800'1107   0x30  Code  Gb  os_core.o [1]
+OS_RdyListRemove         0x800'1137   0x50  Code  Gb  os_core.o [1]
+OS_SchedRoundRobin       0x800'1187   0x56  Code  Gb  os_core.o [1]
+OS_TaskChangePrio        0x800'15cd   0xac  Code  Gb  os_task.o [1]
+OS_TickUpdate            0x800'1499  0x108  Code  Gb  os_tick.o [1]
+RCC_SetFlashLatencyFromMSIRange
+                         0x800'082d   0x74  Code  Lc  stm32l4xx_hal_rcc.o [1]
+Region$$Table$$Base      0x800'16f8          --   Gb  - Linker created -
+Region$$Table$$Limit     0x800'171c          --   Gb  - Linker created -
+SVC_Handler              0x800'178f    0x2  Code  Gb  stm32l4xx_it.o [1]
+SystemClock_Config       0x800'0d65   0x90  Code  Gb  main.o [1]
+SystemCoreClock         0x2000'000c    0x4  Data  Gb  system_stm32l4xx.o [1]
+SystemInit               0x800'171d    0xc  Code  Gb  system_stm32l4xx.o [1]
+TIM6_DAC_IRQHandler      0x800'1793    0x6  Code  Gb  stm32l4xx_it.o [1]
+TIM_Base_SetConfig       0x800'0c13   0x5a  Code  Gb  stm32l4xx_hal_tim.o [1]
+UsageFault_Handler       0x800'178d    0x2  Code  Gb  stm32l4xx_it.o [1]
+__NVIC_SetPriority       0x800'0cb5   0x1a  Code  Lc  stm32l4xx_hal_cortex.o [1]
+__cmain                  0x800'173d         Code  Gb  cmain.o [4]
+__exit                   0x800'1771   0x14  Code  Gb  exit.o [5]
+__iar_copy_init3         0x800'0e1b   0x2e  Code  Gb  copy_init3.o [4]
+__iar_data_init3         0x800'16ad   0x28  Code  Gb  data_init.o [4]
+__iar_init_vfp           0x800'16d5         Code  Gb  fpinit_M.o [3]
+__iar_program_start      0x800'17bd         Code  Gb  cstartup_M.o [4]
+__iar_small_Memset       0x800'0f0d         Code  Gb  ABImemset_small.o [4]
+__iar_small_Memset_word
+                         0x800'0f0d         Code  Gb  ABImemset_small.o [4]
+__iar_small_memset       0x800'0f0d         Code  Gb  ABImemset_small.o [4]
+__iar_zero_init3         0x800'0c7b   0x3a  Code  Gb  zero_init3.o [4]
+__low_level_init         0x800'175b    0x4  Code  Gb  low_level_init.o [2]
+__vector_table           0x800'0000         Data  Gb  startup_stm32l433xx.o [1]
+_call_main               0x800'1749         Code  Gb  cmain.o [4]
+_exit                    0x800'1765         Code  Gb  cexit.o [4]
+_main                    0x800'1757         Code  Gb  cmain.o [4]
+exit                     0x800'175f    0x4  Code  Gb  exit.o [2]
+htim6                   0x2000'03d4   0x4c  Data  Gb  stm32l4xx_hal_timebase_tim.o [1]
+main                     0x800'0d55   0x10  Code  Gb  main.o [1]
+memset                   0x800'0e99   0x14  Code  Gb  memset.o [4]
+uwTick                  0x2000'0004    0x4  Data  Gb  stm32l4xx_hal.o [1]
+uwTickFreq              0x2000'0000    0x1  Data  Gb  stm32l4xx_hal.o [1]
+uwTickPrio              0x2000'0008    0x4  Data  Gb  stm32l4xx_hal.o [1]
+
+
+[1] = D:\MY RESEARCH\STM32\UC_OS_III_Demo\uCOSIII_Demo\EWARM\uCOSIII_Demo\Obj
+[2] = dl7M_tln.a
+[3] = m7M_tls.a
+[4] = rt7M_tl.a
+[5] = shb_l.a
+
+  6'246 bytes of readonly  code memory
+    110 bytes of readonly  data memory
+  2'138 bytes of readwrite data memory
+
+Errors: none
+Warnings: none
