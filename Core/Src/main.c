@@ -22,7 +22,9 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include <os.h>
+#include <cpu_core.h>
+#include <lib_mem.h>
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -43,7 +45,18 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
+#define TASK_STACK_SIZE    512u
 
+static OS_TCB Task1TCB;
+static OS_TCB Task2TCB;
+
+static CPU_STK Task1Stack[TASK_STACK_SIZE];
+static CPU_STK Task2Stack[TASK_STACK_SIZE];
+
+volatile uint32_t CountTask1 = 0;
+volatile uint32_t CountTask2 = 0;
+
+volatile OS_ERR g_os_error = OS_ERR_NONE;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -54,7 +67,49 @@ void SystemClock_Config(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
+static void CheckOsError(OS_ERR err)
+{
+    if (err != OS_ERR_NONE)
+    {
+        g_os_error = err;
+        Error_Handler();
+    }
+}
 
+static void Task1(void *p_arg)
+{
+    OS_ERR err;
+
+    (void)p_arg;
+
+    /* Initialize RTOS SysTick */
+    OS_CPU_SysTickInitFreq(SystemCoreClock);
+
+    while (1)
+    {
+        CountTask1++;
+
+        OSTimeDly(500u, OS_OPT_TIME_DLY, &err);
+
+        CheckOsError(err);
+    }
+}
+
+static void Task2(void *p_arg)
+{
+    OS_ERR err;
+
+    (void)p_arg;
+
+    while (1)
+    {
+        CountTask2++;
+
+        OSTimeDly(1000u, OS_OPT_TIME_DLY, &err);
+
+        CheckOsError(err);
+    }
+}
 /* USER CODE END 0 */
 
 /**
@@ -65,7 +120,7 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
-
+  OS_ERR err;
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
@@ -87,7 +142,74 @@ int main(void)
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
   /* USER CODE BEGIN 2 */
+  /* Update CPU clock frequency */
+  SystemCoreClockUpdate();
 
+  HAL_NVIC_SetPriorityGrouping(NVIC_PRIORITYGROUP_4);
+
+  /* Disable interrupts during OS initialization */
+  __disable_irq();
+
+  /* Stop and clear old SysTick configuration */
+  SysTick->CTRL = 0u;
+  SysTick->VAL  = 0u;
+  SCB->ICSR     = SCB_ICSR_PENDSTCLR_Msk;
+
+  /* Initialize CPU library */
+  CPU_Init();
+
+  /* Initialize memory library */
+  Mem_Init();
+
+  /* Initialize uC/OS-III Kernel */
+  OSInit(&err);
+
+  CheckOsError(err);
+
+  /* Create Task 1 */
+  OSTaskCreate(
+      &Task1TCB,
+      "Task 1",
+      Task1,
+      (void *)0,
+      5u,
+      Task1Stack,
+      TASK_STACK_SIZE / 10u,
+      TASK_STACK_SIZE,
+      0u,
+      0u,
+      (void *)0,
+      OS_OPT_TASK_STK_CHK | OS_OPT_TASK_STK_CLR,
+      &err
+  );
+
+  CheckOsError(err);
+
+  /* Create Task 2 */
+  OSTaskCreate(
+      &Task2TCB,
+      "Task 2",
+      Task2,
+      (void *)0,
+      10u,
+      Task2Stack,
+      TASK_STACK_SIZE / 10u,
+      TASK_STACK_SIZE,
+      0u,
+      0u,
+      (void *)0,
+      OS_OPT_TASK_STK_CHK | OS_OPT_TASK_STK_CLR,
+      &err
+  );
+
+  CheckOsError(err);
+
+  /* Start RTOS Scheduler */
+  OSStart(&err);
+
+  /* OSStart must not return */
+  g_os_error = err;
+  Error_Handler();
   /* USER CODE END 2 */
 
   /* Infinite loop */
